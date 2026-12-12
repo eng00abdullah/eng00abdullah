@@ -1,37 +1,101 @@
-## Hi there 👋
+<div align="center">
 
-# 💫 About Me:
-Hi, I'm Abdullah 👋  <br>- 🎓 Computer Science student from Egypt  <br>- 🤖 Interested in Machine Learning, Deep Learning, NLP, Computer Vision, and Data Science <br>- 📚 Currently learning: Linear Algebra, Calculus, Probability and Statistics, Data Structures, and Python for ML  <br>- 🛠️ Tech stack: Python, C++, NumPy, Pandas, Git, GitHub  <br>- 📌 Working on: small ML projects and problem solving practice  <br>- 📫 Reach me on: abdullahhossam414@gmail.com<br>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f62fe,50:8a3ffc,100:d02670&height=240&section=header&text=Abdullah%20Hossam%20Siam&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20Student%20%C2%B7%20Machine%20Learning%20%C2%B7%20Building%20in%20Public&descAlignY=56&descSize=18" width="100%"/>
 
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=8A3FFC&center=true&vCenter=true&width=800&lines=Artificial+Intelligence+student+from+Egypt.;I+turn+courses+into+notes+people+actually+read.;English+%2B+Arabic.+Code+that+runs.+Charts+that+explain.;IBM+AI+Engineering+%C2%B7+Andrew+Ng+ML+Specialization." alt="Typing SVG" /></a>
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/eng00abdullah) [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/https://www.facebook.com/abdullah.h.siam.2025) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/eng0_0abdullah/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/abdullah-hossam-892062344) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/https://pin.it/5ImTnR6gK) [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/https://www.reddit.com/user/eng0_0abdullah/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@https://www.tiktok.com/@eng0.0abdullah?_r=1&_t=ZS-91oW6hI0E2X) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/https://x.com/eng0_0abdullah) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:abdullahhossam414@gmail.com) 
+![Profile Views](https://komarev.com/ghpvc/?username=eng00abdullah&color=8a3ffc&style=for-the-badge&label=PROFILE+VIEWS)
+![Followers](https://img.shields.io/github/followers/eng00abdullah?style=for-the-badge&color=0f62fe&logo=github)
+![Stars](https://img.shields.io/github/stars/eng00abdullah?style=for-the-badge&color=d02670&logo=github)
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white) ![Adobe Creative Cloud](https://img.shields.io/badge/Adobe%20Creative%20Cloud-DA1F26.svg?style=for-the-badge&logo=Adobe%20Creative%20Cloud&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=eng00abdullah&theme=neon&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=eng00abdullah&theme=neon&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=eng00abdullah&theme=neon&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdullah-hossam-892062344)
+[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=Facebook&logoColor=white)](https://www.facebook.com/abdullah.h.siam.2025)
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://www.instagram.com/eng0_0abdullah/)
+[![X](https://img.shields.io/badge/X-black.svg?style=for-the-badge&logo=X&logoColor=white)](https://x.com/eng0_0abdullah)
+[![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?style=for-the-badge&logo=TikTok&logoColor=white)](https://www.tiktok.com/@eng0.0abdullah)
+[![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?style=for-the-badge&logo=Reddit&logoColor=white)](https://www.reddit.com/user/eng0_0abdullah/)
+[![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?style=for-the-badge&logo=Pinterest&logoColor=white)](https://pin.it/5ImTnR6gK)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abdullahhossam414@gmail.com)
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=eng00abdullah&limit=5&theme=blue_navy&combine_all_yearly_contributions=true)
+</div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=eng00abdullah&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-<!--
-**eng00abdullah/eng00abdullah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About me
 
-Here are some ideas to get you started:
+I'm **Abdullah Hossam Siam**, an Artificial Intelligence student at **Innovation University** (Faculty of Computers and Information Technology), Egypt, and an IEEE student branch member. I'm interested in **Machine Learning, Deep Learning, NLP, Computer Vision, and Data Science**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I learn by building systems around what I study: for every course I take, I write bilingual notes lecture by lecture, verify the code against the material, draw the charts myself, and design hands-on projects on datasets most people never touch — then I publish all of it here. My goal is to become an AI engineer whose work other people can actually learn from, especially Arabic-speaking students who rarely find quality ML material in their own language.
+
+- Currently learning: Linear Algebra, Calculus, Probability and Statistics, Data Structures, Python for ML
+- Working on: small ML projects and problem-solving practice
+- Reach me: abdullahhossam414@gmail.com
+
+## Currently learning
+
+```mermaid
+flowchart LR
+    A["IBM AI Engineering<br/>Professional Certificate<br/>Course 1 of 13 done"] --> B["Deep Learning<br/>Keras · TensorFlow · PyTorch"]
+    B --> C["Generative AI<br/>Transformers · Fine-tuning · RAG"]
+    style A fill:#0f62fe,color:#fff,stroke:none
+    style B fill:#8a3ffc,color:#fff,stroke:none
+    style C fill:#d02670,color:#fff,stroke:none
+```
+
+- **IBM AI Engineering Professional Certificate** — 13 courses, notes published course by course
+- **Machine Learning Specialization** (Andrew Ng, DeepLearning.AI) — all 151 lectures noted in English and Arabic
+- University coursework: computational intelligence, cognitive sciences, software engineering, web development
+
+## Featured work
+
+| Repository | What it is |
+|---|---|
+| [**IBM AI Engineering Professional Certificate**](https://github.com/eng00abdullah/ibm-ai-engineering-professional-certificate) | Bilingual notes, verified code, charts and projects for IBM's 13-course program — updated as I progress |
+| [**Machine Learning Specialization — Andrew Ng**](https://github.com/eng00abdullah/Machine-Learning-Specialization-AndrewNg) | All 151 lectures in English and Arabic, 104 charts, code reproducing the lectures' exact numbers |
+
+## Tech stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,cpp,sklearn,tensorflow,pytorch,js,html,css,git,github,linux,ubuntu&theme=dark&perline=12" alt="Tech stack" />
+
+![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
+![SciPy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=white)
+![Photoshop](https://img.shields.io/badge/Adobe%20Photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white)
+![Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white)
+![Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white)
+![After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white)
+
+</div>
+
+## GitHub stats
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=eng00abdullah&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats" height="170"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=eng00abdullah&layout=compact&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="Top languages" height="170"/>
+
+<img src="https://nirzak-streak-stats.vercel.app/?user=eng00abdullah&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+
+<img src="https://github-contributor-stats.vercel.app/api?username=eng00abdullah&limit=5&theme=tokyonight&combine_all_yearly_contributions=true" alt="Top contributed repos" />
+
+</div>
+
+## How I work
+
+1. **Notes before certificates** — if I can't explain it in two languages, I don't know it yet.
+2. **Verified or it didn't happen** — code in my repos was executed; the numbers in the notes came out of a real run.
+3. **Rare datasets, real problems** — NASA airfoil noise over Titanic, every time.
+4. **Build in public** — progress bars, roadmaps, and honest status in every repo.
+
+---
+
+<div align="center">
+
+> *Learning in public, one lecture at a time — in English and Arabic.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:d02670,50:8a3ffc,100:0f62fe&height=120&section=footer" width="100%"/>
+
+</div>
