@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f62fe,50:8a3ffc,100:d02670&height=240&section=header&text=Abdullah%20Hossam%20Siam&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20Student%20%C2%B7%20Machine%20Learning%20%C2%B7%20Building%20in%20Public&descAlignY=56&descSize=18" width="100%"/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=8A3FFC&center=true&vCenter=true&width=800&lines=Artificial+Intelligence+student+from+Egypt.;I+turn+courses+into+notes+people+actually+read.;English+%2B+Arabic.+Code+that+runs.+Charts+that+explain.;IBM+AI+Engineering+%C2%B7+Andrew+Ng+ML+Specialization." alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=8A3FFC&center=true&vCenter=true&width=820&lines=Abdullah%20Hossam%20Siam%20%E2%80%94%20AI%20student%20from%20Egypt.;Skills%3A%20Python%2C%20scikit-learn%2C%20C%2B%2B%2C%20Deep%20Learning.;IEEE%20member%20building%20ML%20projects%20in%20public.;Goal%3A%20AI%20engineer%20who%20teaches%20what%20he%20learns.;Bilingual%20notes.%20Verified%20code.%20Real%20projects." alt="Typing SVG" /></a>
 
 ![Profile Views](https://komarev.com/ghpvc/?username=eng00abdullah&color=8a3ffc&style=for-the-badge&label=PROFILE+VIEWS)
 ![Followers](https://img.shields.io/github/followers/eng00abdullah?style=for-the-badge&color=0f62fe&logo=github)
@@ -74,12 +74,10 @@ flowchart LR
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=eng00abdullah&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats" height="170"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=eng00abdullah&layout=compact&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="Top languages" height="170"/>
+<img src="https://github-readme-stats.vercel.app/api?username=eng00abdullah&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&hide_rank=true&bg_color=0d1117&title_color=8a3ffc&icon_color=0f62fe&text_color=c9d1d9&border_radius=12" alt="GitHub stats" height="175"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=eng00abdullah&layout=compact&hide_border=true&count_private=true&include_all_commits=true&bg_color=0d1117&title_color=8a3ffc&text_color=c9d1d9&border_radius=12&langs_count=6" alt="Top languages" height="175"/>
 
-<img src="https://nirzak-streak-stats.vercel.app/?user=eng00abdullah&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-
-<img src="https://github-contributor-stats.vercel.app/api?username=eng00abdullah&limit=5&theme=tokyonight&combine_all_yearly_contributions=true" alt="Top contributed repos" />
+<img src="https://streak-stats.demolab.com?user=eng00abdullah&hide_border=true&background=0d1117&ring=8a3ffc&fire=d02670&currStreakLabel=8a3ffc&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&border_radius=12" alt="GitHub streak" />
 
 </div>
 
