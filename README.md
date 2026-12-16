@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f62fe,50:8a3ffc,100:d02670&height=240&section=header&text=Abdullah%20Hossam%20Siam&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20Student%20%C2%B7%20Machine%20Learning%20%C2%B7%20Building%20in%20Public&descAlignY=56&descSize=18" width="100%"/>
+<img src="https://raw.githubusercontent.com/eng00abdullah/eng00abdullah/main/assets/banner.svg" width="100%" alt="Abdullah Hossam Siam — animated neural network banner"/>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=8A3FFC&center=true&vCenter=true&width=820&lines=Abdullah%20Hossam%20Siam%20%E2%80%94%20AI%20student%20from%20Egypt.;Skills%3A%20Python%2C%20scikit-learn%2C%20C%2B%2B%2C%20Deep%20Learning.;IEEE%20member%20building%20ML%20projects%20in%20public.;Goal%3A%20AI%20engineer%20who%20teaches%20what%20he%20learns.;Bilingual%20notes.%20Verified%20code.%20Real%20projects." alt="Typing SVG" /></a>
 
@@ -113,9 +113,32 @@ Three study systems, built lecture by lecture and published for anyone to use �
 
 <img src="https://streak-stats.demolab.com?user=eng00abdullah&hide_border=true&background=0d1117&ring=8a3ffc&fire=d02670&currStreakLabel=8a3ffc&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&border_radius=12" alt="GitHub streak" />
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=eng00abdullah&theme=github_dark" alt="Repos per language" height="175"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=eng00abdullah&theme=github_dark" alt="Most commit language" height="175"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=eng00abdullah&theme=github_dark&utcOffset=2" alt="Productive time" height="175"/>
+
+
+</div>
+
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:d02670,50:8a3ffc,100:0f62fe&height=70&section=header&reversal=true" width="100%"/>
+
+## Contribution art
+
+My contribution graph, three ways — regenerated automatically every day.
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/eng00abdullah/eng00abdullah/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution graph"/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eng00abdullah/eng00abdullah/output-pacman/pacman-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/eng00abdullah/eng00abdullah/output-pacman/pacman-contribution-graph.svg" />
+  <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/eng00abdullah/eng00abdullah/output-pacman/pacman-contribution-graph-dark.svg" width="100%" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eng00abdullah/eng00abdullah/output-pacman/breakout-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/eng00abdullah/eng00abdullah/output-pacman/breakout-contribution-graph.svg" />
+  <img alt="Breakout contribution graph" src="https://raw.githubusercontent.com/eng00abdullah/eng00abdullah/output-pacman/breakout-contribution-graph-dark.svg" width="100%" />
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eng00abdullah/eng00abdullah/output/github-contribution-grid-snake-dark.svg" />
