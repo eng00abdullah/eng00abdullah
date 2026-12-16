@@ -6,6 +6,8 @@
 
 [![Portfolio — abdullahsiam.online](https://img.shields.io/badge/Portfolio-abdullahsiam.online-8a3ffc?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0f62fe)](https://abdullahsiam.online)
 
+*Every lecture I study becomes a note in two languages — so the next Arabic-speaking student doesn't have to start from zero.*
+
 ![Profile Views](https://komarev.com/ghpvc/?username=eng00abdullah&color=8a3ffc&style=for-the-badge&label=PROFILE+VIEWS)
 ![Followers](https://img.shields.io/github/followers/eng00abdullah?style=for-the-badge&color=0f62fe&logo=github)
 ![Stars](https://img.shields.io/github/stars/eng00abdullah?style=for-the-badge&color=d02670&logo=github)
@@ -22,7 +24,14 @@
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f62fe,50:8a3ffc,100:d02670&height=70&section=header&reversal=false" width="100%"/>
+
+## Now
+
+- Working through the **IBM AI Engineering Professional Certificate** — Course 1 of 13 complete, notes and projects published as I go
+- Building hands-on **scikit-learn projects** on rarely used datasets: airfoil noise, ionosphere signals, wholesale customers, bank marketing
+- Helping run workshops and events with the **IEEE IU Student Branch**
+- Everything else lives on my portfolio: **[abdullahsiam.online](https://abdullahsiam.online)**
 
 ## About me
 
@@ -54,6 +63,8 @@ flowchart LR
 - **Machine Learning Specialization** (Andrew Ng, DeepLearning.AI) — all 151 lectures noted in English and Arabic
 - **Mathematics for Machine Learning and Data Science** (DeepLearning.AI) — all 219 lectures noted in English and Arabic
 - University coursework: computational intelligence, cognitive sciences, software engineering, web development
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:d02670,50:8a3ffc,100:0f62fe&height=70&section=header&reversal=true" width="100%"/>
 
 ## Featured repositories
 
@@ -91,6 +102,8 @@ Three study systems, built lecture by lecture and published for anyone to use �
 
 </div>
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f62fe,50:8a3ffc,100:d02670&height=70&section=header&reversal=false" width="100%"/>
+
 ## GitHub stats
 
 <div align="center">
@@ -99,6 +112,16 @@ Three study systems, built lecture by lecture and published for anyone to use �
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=eng00abdullah&layout=compact&hide_border=true&count_private=true&include_all_commits=true&bg_color=0d1117&title_color=8a3ffc&text_color=c9d1d9&border_radius=12&langs_count=6" alt="Top languages" height="175"/>
 
 <img src="https://streak-stats.demolab.com?user=eng00abdullah&hide_border=true&background=0d1117&ring=8a3ffc&fire=d02670&currStreakLabel=8a3ffc&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&border_radius=12" alt="GitHub streak" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=eng00abdullah&theme=github_dark" alt="Repos per language" height="175"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=eng00abdullah&theme=github_dark" alt="Most commit language" height="175"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=eng00abdullah&theme=github_dark&utcOffset=2" alt="Productive time" height="175"/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eng00abdullah/eng00abdullah/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/eng00abdullah/eng00abdullah/output/github-contribution-grid-snake.svg" />
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/eng00abdullah/eng00abdullah/output/github-contribution-grid-snake-dark.svg" width="100%" />
+</picture>
 
 </div>
 
