@@ -4,10 +4,13 @@
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=8A3FFC&center=true&vCenter=true&width=820&lines=Abdullah%20Hossam%20Siam%20%E2%80%94%20AI%20student%20from%20Egypt.;Skills%3A%20Python%2C%20scikit-learn%2C%20C%2B%2B%2C%20Deep%20Learning.;IEEE%20member%20building%20ML%20projects%20in%20public.;Goal%3A%20AI%20engineer%20who%20teaches%20what%20he%20learns.;Bilingual%20notes.%20Verified%20code.%20Real%20projects." alt="Typing SVG" /></a>
 
+[![Portfolio — abdullahsiam.online](https://img.shields.io/badge/Portfolio-abdullahsiam.online-8a3ffc?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0f62fe)](https://abdullahsiam.online)
+
 ![Profile Views](https://komarev.com/ghpvc/?username=eng00abdullah&color=8a3ffc&style=for-the-badge&label=PROFILE+VIEWS)
 ![Followers](https://img.shields.io/github/followers/eng00abdullah?style=for-the-badge&color=0f62fe&logo=github)
 ![Stars](https://img.shields.io/github/stars/eng00abdullah?style=for-the-badge&color=d02670&logo=github)
 
+[![Website](https://img.shields.io/badge/Website-abdullahsiam.online-8a3ffc?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0d1117)](https://abdullahsiam.online)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdullah-hossam-892062344)
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=Facebook&logoColor=white)](https://www.facebook.com/abdullah.h.siam.2025)
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://www.instagram.com/eng0_0abdullah/)
@@ -23,13 +26,18 @@
 
 ## About me
 
-I'm **Abdullah Hossam Siam**, an Artificial Intelligence student at **Innovation University** (Faculty of Computers and Information Technology), Egypt, and an IEEE student branch member. I'm interested in **Machine Learning, Deep Learning, NLP, Computer Vision, and Data Science**.
+I'm **Abdullah Hossam Siam**, an Artificial Intelligence student at **Innovation University** (Faculty of Computers and Information Technology), Egypt, and an IEEE student branch member. I'm interested in **Machine Learning, Deep Learning, NLP, Computer Vision, and Data Science**. My portfolio, projects, and story live at **[abdullahsiam.online](https://abdullahsiam.online)**.
 
 I learn by building systems around what I study: for every course I take, I write bilingual notes lecture by lecture, verify the code against the material, draw the charts myself, and design hands-on projects on datasets most people never touch — then I publish all of it here. My goal is to become an AI engineer whose work other people can actually learn from, especially Arabic-speaking students who rarely find quality ML material in their own language.
 
 - Currently learning: Linear Algebra, Calculus, Probability and Statistics, Data Structures, Python for ML
 - Working on: small ML projects and problem-solving practice
 - Reach me: abdullahhossam414@gmail.com
+- Portfolio: [abdullahsiam.online](https://abdullahsiam.online)
+
+## What I build
+
+Bilingual ML study systems with verified code — lecture-by-lecture notes in English and Arabic, charts drawn to match the material, and hands-on projects on datasets most people never touch. Alongside that, I help run workshops and events with the IEEE student branch at my university.
 
 ## Currently learning
 
@@ -42,16 +50,29 @@ flowchart LR
     style C fill:#d02670,color:#fff,stroke:none
 ```
 
-- **IBM AI Engineering Professional Certificate** — 13 courses, notes published course by course
+- **IBM AI Engineering Professional Certificate** — 13-course certificate; Course 1 complete, with hands-on projects, and notes published course by course
 - **Machine Learning Specialization** (Andrew Ng, DeepLearning.AI) — all 151 lectures noted in English and Arabic
+- **Mathematics for Machine Learning and Data Science** (DeepLearning.AI) — all 219 lectures noted in English and Arabic
 - University coursework: computational intelligence, cognitive sciences, software engineering, web development
 
-## Featured work
+## Featured repositories
 
-| Repository | What it is |
+Three study systems, built lecture by lecture and published for anyone to use — especially Arabic-speaking students learning ML.
+
+<div align="center">
+
+<a href="https://github.com/eng00abdullah/IBM-AI-Engineering-Professional-Certificate"><img src="https://github-readme-stats.vercel.app/api/pin/?username=eng00abdullah&repo=IBM-AI-Engineering-Professional-Certificate&bg_color=0d1117&title_color=8a3ffc&icon_color=0f62fe&text_color=c9d1d9&hide_border=true&border_radius=12" alt="IBM AI Engineering Professional Certificate" /></a>
+<a href="https://github.com/eng00abdullah/Machine-Learning-Specialization-AndrewNg"><img src="https://github-readme-stats.vercel.app/api/pin/?username=eng00abdullah&repo=Machine-Learning-Specialization-AndrewNg&bg_color=0d1117&title_color=8a3ffc&icon_color=0f62fe&text_color=c9d1d9&hide_border=true&border_radius=12" alt="Machine Learning Specialization — Andrew Ng" /></a>
+
+<a href="https://github.com/eng00abdullah/mathematics-for-machine-learning-and-data-science"><img src="https://github-readme-stats.vercel.app/api/pin/?username=eng00abdullah&repo=mathematics-for-machine-learning-and-data-science&bg_color=0d1117&title_color=8a3ffc&icon_color=0f62fe&text_color=c9d1d9&hide_border=true&border_radius=12" alt="Mathematics for Machine Learning and Data Science" /></a>
+
+</div>
+
+| Repository | What's inside |
 |---|---|
-| [**IBM AI Engineering Professional Certificate**](https://github.com/eng00abdullah/ibm-ai-engineering-professional-certificate) | Bilingual notes, verified code, charts and projects for IBM's 13-course program — updated as I progress |
-| [**Machine Learning Specialization — Andrew Ng**](https://github.com/eng00abdullah/Machine-Learning-Specialization-AndrewNg) | All 151 lectures in English and Arabic, 104 charts, code reproducing the lectures' exact numbers |
+| [**IBM AI Engineering Professional Certificate**](https://github.com/eng00abdullah/IBM-AI-Engineering-Professional-Certificate) | IBM's 13-course certificate, noted in English and Arabic — Course 1 complete, with verified code, charts, and hands-on projects |
+| [**Machine Learning Specialization — Andrew Ng**](https://github.com/eng00abdullah/Machine-Learning-Specialization-AndrewNg) | Andrew Ng's full specialization: all 151 lectures in English and Arabic, with code reproducing the lectures' exact numbers |
+| [**Mathematics for Machine Learning and Data Science**](https://github.com/eng00abdullah/mathematics-for-machine-learning-and-data-science) | The math behind ML — linear algebra, calculus, probability and statistics — all 219 lectures in English and Arabic |
 
 ## Tech stack
 
