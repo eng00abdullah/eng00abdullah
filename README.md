@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/eng00abdullah/eng00abdullah/main/assets/banner.svg" width="100%" alt="Abdullah Hossam Siam — cozy animated banner with a cat, a plant and books"/>
+<img src="https://raw.githubusercontent.com/eng00abdullah/eng00abdullah/main/assets/banner-garden.svg" width="100%" alt="Abdullah Hossam Siam — cozy animated banner with a cat, a plant and books"/>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Nunito&weight=600&size=22&pause=1000&color=B85C38&center=true&vCenter=true&width=820&lines=Abdullah%20Hossam%20Siam%20%E2%80%94%20AI%20student%20from%20Egypt.;Skills%3A%20Python%2C%20scikit-learn%2C%20C%2B%2B%2C%20Deep%20Learning.;IEEE%20member%20building%20ML%20projects%20in%20public.;Goal%3A%20AI%20engineer%20who%20teaches%20what%20he%20learns.;Bilingual%20notes.%20Verified%20code.%20Real%20projects." alt="Typing SVG" /></a>
 

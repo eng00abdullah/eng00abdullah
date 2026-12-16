@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#FBF3E4"/><stop offset=".55" stop-color="#F3DFC2"/><stop offset="1" stop-color="#E3C9A8"/>
+</linearGradient>
+<radialGradient id="sun"><stop offset="0" stop-color="#F2C572"/><stop offset="1" stop-color="#D9A441"/></radialGradient>
+</defs>
+<rect width="1200" height="380" fill="url(#sky)"/>
+<style>
+.name{font-family:'Segoe UI Rounded','Nunito','Verdana',sans-serif;font-weight:800;fill:#3E2F26}
+.tag{font-family:'Segoe UI','Verdana',sans-serif;fill:#B85C38}
+.small{font-family:'Segoe UI','Verdana',sans-serif;fill:#6F8261}
+@keyframes sway{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
+@keyframes tail{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(14deg)}}
+@keyframes drift{0%{transform:translateY(0) rotate(0deg);opacity:0}15%{opacity:.85}85%{opacity:.85}100%{transform:translateY(-120px) rotate(40deg);opacity:0}}
+@keyframes spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+.plant{transform-origin:905px 300px;animation:sway 4s ease-in-out infinite}
+.tail{transform-origin:1010px 318px;animation:tail 2.6s ease-in-out infinite}
+.rays{transform-origin:1060px 88px;animation:spin 46s linear infinite}
+.cat{animation:bob 3.4s ease-in-out infinite}
+.eyes{transform-origin:975px 262px;animation:blink 4.6s infinite}
+.sq{animation:drift linear infinite}
+</style>
+<!-- sun -->
+<g class="rays" stroke="#D9A441" stroke-width="5" stroke-linecap="round" opacity=".65">
+<line x1="1112" y1="88" x2="1130" y2="88"/><line x1="1105" y1="114" x2="1121" y2="123"/><line x1="1086" y1="133" x2="1095" y2="149"/><line x1="1060" y1="140" x2="1060" y2="158"/><line x1="1034" y1="133" x2="1025" y2="149"/><line x1="1015" y1="114" x2="999" y2="123"/><line x1="1008" y1="88" x2="990" y2="88"/><line x1="1015" y1="62" x2="999" y2="53"/><line x1="1034" y1="43" x2="1025" y2="27"/><line x1="1060" y1="36" x2="1060" y2="18"/><line x1="1086" y1="43" x2="1095" y2="27"/><line x1="1105" y1="62" x2="1121" y2="53"/></g>
+<circle cx="1060" cy="88" r="42" fill="url(#sun)"/>
+<circle cx="1046" cy="82" r="4" fill="#3E2F26"/><circle cx="1074" cy="82" r="4" fill="#3E2F26"/>
+<path d="M1048 96 Q1060 106 1072 96" stroke="#3E2F26" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+<!-- clouds -->
+<g fill="#FFF9EE" opacity=".9">
+<ellipse cx="180" cy="70" rx="62" ry="22"/><ellipse cx="225" cy="58" rx="42" ry="18"/>
+<ellipse cx="700" cy="52" rx="52" ry="18"/><ellipse cx="738" cy="42" rx="34" ry="14"/>
+</g>
+<!-- birds -->
+<g stroke="#3E2F26" stroke-width="3" fill="none" stroke-linecap="round" opacity=".55">
+<path d="M420 84 q10 -10 20 0 q10 -10 20 0"/><path d="M500 118 q8 -8 16 0 q8 -8 16 0"/>
+</g>
+<!-- hills -->
+<path d="M0 300 Q260 238 560 292 T1200 282 V380 H0 Z" fill="#8A9B7A" opacity=".55"/>
+<path d="M0 332 Q340 282 700 326 T1200 318 V380 H0 Z" fill="#6F8261"/>
+<!-- drifting squares -->
+<rect class="sq" x="703" y="229" width="13" height="13" rx="3" fill="#C96F4A" style="animation-duration:6.4s;animation-delay:-4.8s"/><rect class="sq" x="788" y="284" width="7" height="7" rx="3" fill="#D9B98A" style="animation-duration:7.1s;animation-delay:-0.8s"/><rect class="sq" x="896" y="218" width="10" height="10" rx="3" fill="#C96F4A" style="animation-duration:8.8s;animation-delay:-0.5s"/><rect class="sq" x="293" y="238" width="7" height="7" rx="3" fill="#D9B98A" style="animation-duration:8.9s;animation-delay:-0.4s"/><rect class="sq" x="492" y="215" width="15" height="15" rx="3" fill="#D9A441" style="animation-duration:7.4s;animation-delay:-1.3s"/><rect class="sq" x="281" y="283" width="11" height="11" rx="3" fill="#D9B98A" style="animation-duration:10.1s;animation-delay:-1.6s"/><rect class="sq" x="424" y="257" width="8" height="8" rx="3" fill="#D9B98A" style="animation-duration:9.6s;animation-delay:-5.1s"/><rect class="sq" x="461" y="273" width="15" height="15" rx="3" fill="#D9A08C" style="animation-duration:9.9s;animation-delay:-4.2s"/><rect class="sq" x="968" y="256" width="11" height="11" rx="3" fill="#D9A441" style="animation-duration:10.0s;animation-delay:-6.3s"/><rect class="sq" x="539" y="220" width="11" height="11" rx="3" fill="#D9B98A" style="animation-duration:8.5s;animation-delay:-3.1s"/><rect class="sq" x="959" y="246" width="8" height="8" rx="3" fill="#C96F4A" style="animation-duration:8.6s;animation-delay:-1.5s"/><rect class="sq" x="740" y="229" width="14" height="14" rx="3" fill="#D9A08C" style="animation-duration:6.2s;animation-delay:-6.0s"/><rect class="sq" x="682" y="253" width="12" height="12" rx="3" fill="#D9B98A" style="animation-duration:8.5s;animation-delay:-7.2s"/><rect class="sq" x="180" y="317" width="8" height="8" rx="3" fill="#8A9B7A" style="animation-duration:8.4s;animation-delay:-6.0s"/><rect class="sq" x="164" y="303" width="11" height="11" rx="3" fill="#D9B98A" style="animation-duration:11.0s;animation-delay:-7.4s"/><rect class="sq" x="622" y="301" width="13" height="13" rx="3" fill="#8A9B7A" style="animation-duration:6.1s;animation-delay:-4.2s"/>
+<!-- name -->
+<text class="name" x="70" y="150" font-size="64">Abdullah Hossam Siam</text>
+<text class="tag" x="74" y="196" font-size="27" font-weight="600">AI student from Egypt · bilingual notes, verified code</text>
+<text class="small" x="74" y="232" font-size="20">learning in public, one lecture at a time</text>
+<!-- books -->
+<g>
+<rect x="770" y="318" width="92" height="20" rx="5" fill="#C96F4A"/>
+<rect x="778" y="298" width="80" height="20" rx="5" fill="#D9A441"/>
+<rect x="786" y="278" width="66" height="20" rx="5" fill="#6F8261"/>
+<rect x="786" y="278" width="10" height="20" fill="#FBF3E4" opacity=".55"/>
+</g>
+<!-- plant -->
+<g class="plant">
+<path d="M905 300 C895 262 868 252 852 258 C862 284 884 298 905 300Z" fill="#6F8261"/>
+<path d="M905 300 C912 258 940 244 958 252 C950 282 928 298 905 300Z" fill="#8A9B7A"/>
+<path d="M905 300 C903 262 892 240 905 224 C920 242 914 276 905 300Z" fill="#6F8261"/>
+</g>
+<path d="M878 300 h54 l-7 44 h-40 Z" fill="#C96F4A"/>
+<rect x="872" y="292" width="66" height="13" rx="6" fill="#B85C38"/>
+<!-- cat -->
+<g class="cat">
+<path class="tail" d="M1010 318 C1052 318 1064 282 1046 262" stroke="#3E2F26" stroke-width="13" fill="none" stroke-linecap="round"/>
+<ellipse cx="975" cy="318" rx="46" ry="34" fill="#3E2F26"/>
+<circle cx="975" cy="262" r="36" fill="#3E2F26"/>
+<path d="M948 240 L940 208 L968 228 Z" fill="#3E2F26"/><path d="M1002 240 L1010 208 L982 228 Z" fill="#3E2F26"/>
+<path d="M950 234 L946 218 L960 228 Z" fill="#D9A08C"/><path d="M1000 234 L1004 218 L990 228 Z" fill="#D9A08C"/>
+<g class="eyes"><circle cx="962" cy="262" r="4.5" fill="#FBF3E4"/><circle cx="988" cy="262" r="4.5" fill="#FBF3E4"/></g>
+<path d="M970 274 q5 5 10 0" stroke="#D9A08C" stroke-width="3" fill="none" stroke-linecap="round"/>
+<g stroke="#FBF3E4" stroke-width="2" opacity=".7" stroke-linecap="round">
+<line x1="930" y1="270" x2="950" y2="273"/><line x1="930" y1="280" x2="950" y2="278"/>
+<line x1="1020" y1="270" x2="1000" y2="273"/><line x1="1020" y1="280" x2="1000" y2="278"/></g>
+<ellipse cx="948" cy="348" rx="15" ry="8" fill="#3E2F26"/><ellipse cx="1002" cy="348" rx="15" ry="8" fill="#3E2F26"/>
+</g>
+<!-- flowers -->
+<g><line x1="120" y1="360" x2="120" y2="344" stroke="#6F8261" stroke-width="3"/><circle cx="120" cy="340" r="7" fill="#C96F4A"/><circle cx="120" cy="340" r="3" fill="#FBF3E4"/></g><g><line x1="210" y1="372" x2="210" y2="356" stroke="#6F8261" stroke-width="3"/><circle cx="210" cy="352" r="7" fill="#D9A441"/><circle cx="210" cy="352" r="3" fill="#FBF3E4"/></g><g><line x1="330" y1="364" x2="330" y2="348" stroke="#6F8261" stroke-width="3"/><circle cx="330" cy="344" r="7" fill="#D9A08C"/><circle cx="330" cy="344" r="3" fill="#FBF3E4"/></g><g><line x1="560" y1="372" x2="560" y2="356" stroke="#6F8261" stroke-width="3"/><circle cx="560" cy="352" r="7" fill="#C96F4A"/><circle cx="560" cy="352" r="3" fill="#FBF3E4"/></g><g><line x1="660" y1="360" x2="660" y2="344" stroke="#6F8261" stroke-width="3"/><circle cx="660" cy="340" r="7" fill="#D9A441"/><circle cx="660" cy="340" r="3" fill="#FBF3E4"/></g><g><line x1="1100" y1="366" x2="1100" y2="350" stroke="#6F8261" stroke-width="3"/><circle cx="1100" cy="346" r="7" fill="#D9A08C"/><circle cx="1100" cy="346" r="3" fill="#FBF3E4"/></g></svg>
