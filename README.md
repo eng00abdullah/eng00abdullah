@@ -74,7 +74,7 @@ flowchart LR
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=eng00abdullah&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&hide_rank=true&bg_color=0d1117&title_color=8a3ffc&icon_color=0f62fe&text_color=c9d1d9&border_radius=12" alt="GitHub stats" height="175"/>
+<img src="https://github-readme-stats.vercel.app/api?username=eng00abdullah&show_icons=true&hide_border=true&hide_rank=true&bg_color=0d1117&title_color=8a3ffc&icon_color=0f62fe&text_color=c9d1d9&border_radius=12" alt="GitHub stats" height="175"/>
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=eng00abdullah&layout=compact&hide_border=true&count_private=true&include_all_commits=true&bg_color=0d1117&title_color=8a3ffc&text_color=c9d1d9&border_radius=12&langs_count=6" alt="Top languages" height="175"/>
 
 <img src="https://streak-stats.demolab.com?user=eng00abdullah&hide_border=true&background=0d1117&ring=8a3ffc&fire=d02670&currStreakLabel=8a3ffc&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&border_radius=12" alt="GitHub streak" />
