@@ -22,8 +22,8 @@ jobs:
         with:
           github_user_name: eng00abdullah
           outputs: |
-            dist/github-contribution-grid-snake.svg?color_snake=#8a3ffc&color_dots=#ebedf0,#c4b5fd,#8a3ffc,#6d28d9,#d02670
-            dist/github-contribution-grid-snake-dark.svg?color_snake=#d02670&color_dots=#161b22,#0f62fe,#8a3ffc,#6d28d9,#d02670
+            dist/github-contribution-grid-snake.svg?color_snake=#B85C38&color_dots=#F1E4CE,#E3C9A8,#D9A441,#C96F4A,#8A9B7A
+            dist/github-contribution-grid-snake-dark.svg?color_snake=#D9A441&color_dots=#2B211C,#6F8261,#8A9B7A,#C96F4A,#D9A441
 
       - name: Push snake animation to the output branch
         uses: crazy-max/ghaction-github-pages@v4

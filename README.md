@@ -1,18 +1,18 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/eng00abdullah/eng00abdullah/main/assets/banner.svg" width="100%" alt="Abdullah Hossam Siam — animated neural network banner"/>
+<img src="https://raw.githubusercontent.com/eng00abdullah/eng00abdullah/main/assets/banner.svg" width="100%" alt="Abdullah Hossam Siam — cozy animated banner with a cat, a plant and books"/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=8A3FFC&center=true&vCenter=true&width=820&lines=Abdullah%20Hossam%20Siam%20%E2%80%94%20AI%20student%20from%20Egypt.;Skills%3A%20Python%2C%20scikit-learn%2C%20C%2B%2B%2C%20Deep%20Learning.;IEEE%20member%20building%20ML%20projects%20in%20public.;Goal%3A%20AI%20engineer%20who%20teaches%20what%20he%20learns.;Bilingual%20notes.%20Verified%20code.%20Real%20projects." alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Nunito&weight=600&size=22&pause=1000&color=B85C38&center=true&vCenter=true&width=820&lines=Abdullah%20Hossam%20Siam%20%E2%80%94%20AI%20student%20from%20Egypt.;Skills%3A%20Python%2C%20scikit-learn%2C%20C%2B%2B%2C%20Deep%20Learning.;IEEE%20member%20building%20ML%20projects%20in%20public.;Goal%3A%20AI%20engineer%20who%20teaches%20what%20he%20learns.;Bilingual%20notes.%20Verified%20code.%20Real%20projects." alt="Typing SVG" /></a>
 
-[![Portfolio — abdullahsiam.online](https://img.shields.io/badge/Portfolio-abdullahsiam.online-8a3ffc?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0f62fe)](https://abdullahsiam.online)
+[![Portfolio — abdullahsiam.online](https://img.shields.io/badge/Portfolio-abdullahsiam.online-C96F4A?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=6F8261)](https://abdullahsiam.online)
 
 *Every lecture I study becomes a note in two languages — so the next Arabic-speaking student doesn't have to start from zero.*
 
-![Profile Views](https://komarev.com/ghpvc/?username=eng00abdullah&color=8a3ffc&style=for-the-badge&label=PROFILE+VIEWS)
-![Followers](https://img.shields.io/github/followers/eng00abdullah?style=for-the-badge&color=0f62fe&logo=github)
-![Stars](https://img.shields.io/github/stars/eng00abdullah?style=for-the-badge&color=d02670&logo=github)
+![Profile Views](https://komarev.com/ghpvc/?username=eng00abdullah&color=C96F4A&style=for-the-badge&label=PROFILE+VIEWS)
+![Followers](https://img.shields.io/github/followers/eng00abdullah?style=for-the-badge&color=6F8261&logo=github)
+![Stars](https://img.shields.io/github/stars/eng00abdullah?style=for-the-badge&color=D9A441&logo=github)
 
-[![Website](https://img.shields.io/badge/Website-abdullahsiam.online-8a3ffc?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0d1117)](https://abdullahsiam.online)
+[![Website](https://img.shields.io/badge/Website-abdullahsiam.online-C96F4A?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=2B211C)](https://abdullahsiam.online)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdullah-hossam-892062344)
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=Facebook&logoColor=white)](https://www.facebook.com/abdullah.h.siam.2025)
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://www.instagram.com/eng0_0abdullah/)
@@ -34,7 +34,7 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f62fe,50:8a3ffc,100:d02670&height=70&section=header&reversal=false" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E3C9A8,50:C96F4A,100:8A9B7A&height=70&section=header&reversal=false" width="100%"/>
 
 ## Now
 
@@ -64,9 +64,9 @@ Bilingual ML study systems with verified code — lecture-by-lecture notes in En
 flowchart LR
     A["IBM AI Engineering<br/>Professional Certificate<br/>Course 1 of 13 done"] --> B["Deep Learning<br/>Keras · TensorFlow · PyTorch"]
     B --> C["Generative AI<br/>Transformers · Fine-tuning · RAG"]
-    style A fill:#0f62fe,color:#fff,stroke:none
-    style B fill:#8a3ffc,color:#fff,stroke:none
-    style C fill:#d02670,color:#fff,stroke:none
+    style A fill:#6F8261,color:#fff,stroke:none
+    style B fill:#C96F4A,color:#fff,stroke:none
+    style C fill:#D9A441,color:#fff,stroke:none
 ```
 
 - **IBM AI Engineering Professional Certificate** — 13-course certificate; Course 1 complete, with hands-on projects, and notes published course by course
@@ -74,7 +74,7 @@ flowchart LR
 - **Mathematics for Machine Learning and Data Science** (DeepLearning.AI) — all 219 lectures noted in English and Arabic
 - University coursework: computational intelligence, cognitive sciences, software engineering, web development
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:d02670,50:8a3ffc,100:0f62fe&height=70&section=header&reversal=true" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8A9B7A,50:C96F4A,100:E3C9A8&height=70&section=header&reversal=true" width="100%"/>
 
 <img src="assets/code-rain.svg" width="100%" alt="Falling code rain of ML terms"/>
 
@@ -84,10 +84,10 @@ Three study systems, built lecture by lecture and published for anyone to use �
 
 <div align="center">
 
-<a href="https://github.com/eng00abdullah/IBM-AI-Engineering-Professional-Certificate"><img src="https://github-readme-stats.vercel.app/api/pin/?username=eng00abdullah&repo=IBM-AI-Engineering-Professional-Certificate&bg_color=0d1117&title_color=8a3ffc&icon_color=0f62fe&text_color=c9d1d9&hide_border=true&border_radius=12" alt="IBM AI Engineering Professional Certificate" /></a>
-<a href="https://github.com/eng00abdullah/Machine-Learning-Specialization-AndrewNg"><img src="https://github-readme-stats.vercel.app/api/pin/?username=eng00abdullah&repo=Machine-Learning-Specialization-AndrewNg&bg_color=0d1117&title_color=8a3ffc&icon_color=0f62fe&text_color=c9d1d9&hide_border=true&border_radius=12" alt="Machine Learning Specialization — Andrew Ng" /></a>
+<a href="https://github.com/eng00abdullah/IBM-AI-Engineering-Professional-Certificate"><img src="https://github-readme-stats.vercel.app/api/pin/?username=eng00abdullah&repo=IBM-AI-Engineering-Professional-Certificate&bg_color=2B211C&title_color=C96F4A&icon_color=6F8261&text_color=EADBC8&hide_border=true&border_radius=12" alt="IBM AI Engineering Professional Certificate" /></a>
+<a href="https://github.com/eng00abdullah/Machine-Learning-Specialization-AndrewNg"><img src="https://github-readme-stats.vercel.app/api/pin/?username=eng00abdullah&repo=Machine-Learning-Specialization-AndrewNg&bg_color=2B211C&title_color=C96F4A&icon_color=6F8261&text_color=EADBC8&hide_border=true&border_radius=12" alt="Machine Learning Specialization — Andrew Ng" /></a>
 
-<a href="https://github.com/eng00abdullah/mathematics-for-machine-learning-and-data-science"><img src="https://github-readme-stats.vercel.app/api/pin/?username=eng00abdullah&repo=mathematics-for-machine-learning-and-data-science&bg_color=0d1117&title_color=8a3ffc&icon_color=0f62fe&text_color=c9d1d9&hide_border=true&border_radius=12" alt="Mathematics for Machine Learning and Data Science" /></a>
+<a href="https://github.com/eng00abdullah/mathematics-for-machine-learning-and-data-science"><img src="https://github-readme-stats.vercel.app/api/pin/?username=eng00abdullah&repo=mathematics-for-machine-learning-and-data-science&bg_color=2B211C&title_color=C96F4A&icon_color=6F8261&text_color=EADBC8&hide_border=true&border_radius=12" alt="Mathematics for Machine Learning and Data Science" /></a>
 
 </div>
 
@@ -101,7 +101,7 @@ Three study systems, built lecture by lecture and published for anyone to use �
 
 <div align="center">
 
-<img src="assets/tech-orbit.svg" width="52%" alt="Tech orbit — Python, ML, Deep Learning and GenAI orbiting an AI core"/>
+<img src="assets/tech-orbit.svg" width="52%" alt="Tech orbit — Python, ML, Deep Learning and GenAI orbiting a warm core"/>
 
 <img src="https://skillicons.dev/icons?i=python,cpp,sklearn,tensorflow,pytorch,js,html,css,git,github,linux,ubuntu&theme=dark&perline=12" alt="Tech stack" />
 
@@ -116,23 +116,23 @@ Three study systems, built lecture by lecture and published for anyone to use �
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f62fe,50:8a3ffc,100:d02670&height=70&section=header&reversal=false" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E3C9A8,50:C96F4A,100:8A9B7A&height=70&section=header&reversal=false" width="100%"/>
 
 ## GitHub stats
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=eng00abdullah&show_icons=true&hide_border=true&hide_rank=true&bg_color=0d1117&title_color=8a3ffc&icon_color=0f62fe&text_color=c9d1d9&border_radius=12" alt="GitHub stats" height="175"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=eng00abdullah&layout=compact&hide_border=true&count_private=true&include_all_commits=true&bg_color=0d1117&title_color=8a3ffc&text_color=c9d1d9&border_radius=12&langs_count=6" alt="Top languages" height="175"/>
+<img src="https://github-readme-stats.vercel.app/api?username=eng00abdullah&show_icons=true&hide_border=true&hide_rank=true&bg_color=2B211C&title_color=C96F4A&icon_color=6F8261&text_color=EADBC8&border_radius=12" alt="GitHub stats" height="175"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=eng00abdullah&layout=compact&hide_border=true&count_private=true&include_all_commits=true&bg_color=2B211C&title_color=C96F4A&text_color=EADBC8&border_radius=12&langs_count=6" alt="Top languages" height="175"/>
 
-<img src="https://streak-stats.demolab.com?user=eng00abdullah&hide_border=true&background=0d1117&ring=8a3ffc&fire=d02670&currStreakLabel=8a3ffc&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&border_radius=12" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com?user=eng00abdullah&hide_border=true&background=2B211C&ring=C96F4A&fire=D9A441&currStreakLabel=E3C9A8&sideLabels=EADBC8&currStreakNum=FBF3E4&sideNums=FBF3E4&dates=B8A58F&border_radius=12" alt="GitHub streak" />
 
 
 
 </div>
 
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:d02670,50:8a3ffc,100:0f62fe&height=70&section=header&reversal=true" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8A9B7A,50:C96F4A,100:E3C9A8&height=70&section=header&reversal=true" width="100%"/>
 
 ## Contribution art
 
@@ -175,6 +175,6 @@ My contribution graph, three ways — regenerated automatically every day.
 
 > *Learning in public, one lecture at a time — in English and Arabic.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:d02670,50:8a3ffc,100:0f62fe&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8A9B7A,50:C96F4A,100:E3C9A8&height=120&section=footer" width="100%"/>
 
 </div>
