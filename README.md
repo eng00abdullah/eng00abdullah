@@ -24,6 +24,16 @@
 
 </div>
 
+<div align="center">
+
+## Assembled from squares
+
+3,136 squares fly in from everywhere, in random order, and become me. Watch it loop.
+
+<img src="assets/mosaic-portrait.svg" width="72%" alt="Animated mosaic portrait assembled from 3,136 flying squares"/>
+
+</div>
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f62fe,50:8a3ffc,100:d02670&height=70&section=header&reversal=false" width="100%"/>
 
 ## Now
@@ -66,6 +76,8 @@ flowchart LR
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:d02670,50:8a3ffc,100:0f62fe&height=70&section=header&reversal=true" width="100%"/>
 
+<img src="assets/code-rain.svg" width="100%" alt="Falling code rain of ML terms"/>
+
 ## Featured repositories
 
 Three study systems, built lecture by lecture and published for anyone to use — especially Arabic-speaking students learning ML.
@@ -88,6 +100,8 @@ Three study systems, built lecture by lecture and published for anyone to use �
 ## Tech stack
 
 <div align="center">
+
+<img src="assets/tech-orbit.svg" width="52%" alt="Tech orbit — Python, ML, Deep Learning and GenAI orbiting an AI core"/>
 
 <img src="https://skillicons.dev/icons?i=python,cpp,sklearn,tensorflow,pytorch,js,html,css,git,github,linux,ubuntu&theme=dark&perline=12" alt="Tech stack" />
 
