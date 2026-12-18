@@ -2,7 +2,7 @@
 
 <img src="https://raw.githubusercontent.com/eng00abdullah/eng00abdullah/main/assets/hero-exe.svg" width="100%" alt="ABDULLAH.EXE — terminal boot sequence with a pixel portrait made of warm squares"/>
 
-<img src="https://raw.githubusercontent.com/eng00abdullah/eng00abdullah/main/assets/name-squares.svg" width="92%" alt="ABDULLAH written in contribution squares lighting up one by one"/>
+<img src="https://raw.githubusercontent.com/eng00abdullah/eng00abdullah/main/assets/name-in-squares.svg" width="92%" alt="ABDULLAH written in contribution squares lighting up one by one"/>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Nunito&weight=600&size=22&pause=1000&color=B85C38&center=true&vCenter=true&width=820&lines=Abdullah%20Hossam%20Siam%20%E2%80%94%20AI%20student%20from%20Egypt.;Skills%3A%20Python%2C%20scikit-learn%2C%20C%2B%2B%2C%20Deep%20Learning.;IEEE%20member%20building%20ML%20projects%20in%20public.;Goal%3A%20AI%20engineer%20who%20teaches%20what%20he%20learns.;Bilingual%20notes.%20Verified%20code.%20Real%20projects." alt="Typing SVG" /></a>
 
