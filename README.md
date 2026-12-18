@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/eng00abdullah/eng00abdullah/main/assets/hero-exe-v2.svg" width="100%" alt="ABDULLAH.EXE — terminal boot sequence with a pixel portrait made of warm squares"/>
+<img src="./assets/hero-exe-v2.svg" width="100%" alt="ABDULLAH.EXE — terminal boot sequence with a pixel portrait made of warm squares"/>
 
-<img src="https://raw.githubusercontent.com/eng00abdullah/eng00abdullah/main/assets/name-in-squares-v2.svg" width="92%" alt="ABDULLAH written in contribution squares lighting up one by one"/>
+<img src="./assets/name-in-squares-v2.svg" width="92%" alt="ABDULLAH written in contribution squares lighting up one by one"/>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Nunito&weight=600&size=22&pause=1000&color=B85C38&center=true&vCenter=true&width=820&lines=Abdullah%20Hossam%20Siam%20%E2%80%94%20AI%20student%20from%20Egypt.;Skills%3A%20Python%2C%20scikit-learn%2C%20C%2B%2B%2C%20Deep%20Learning.;IEEE%20member%20building%20ML%20projects%20in%20public.;Goal%3A%20AI%20engineer%20who%20teaches%20what%20he%20learns.;Bilingual%20notes.%20Verified%20code.%20Real%20projects." alt="Typing SVG" /></a>
 
@@ -28,7 +28,7 @@
 
 ## About me
 
-<img src="https://raw.githubusercontent.com/eng00abdullah/eng00abdullah/main/assets/about-gitlog.svg" width="100%" alt="About me as a git log timeline"/>
+<img src="./assets/about-gitlog.svg" width="100%" alt="About me as a git log timeline"/>
 
 I'm **Abdullah Hossam Siam**, an Artificial Intelligence student at **Innovation University** (Faculty of Computers and Information Technology), Egypt, and an IEEE student branch member. I'm interested in **Machine Learning, Deep Learning, NLP, Computer Vision, and Data Science**.
 
@@ -40,7 +40,7 @@ I learn by building systems around what I study: for every course I take, I writ
 
 9,216 squares fly in from everywhere, in random order, and become me. Watch it loop.
 
-<img src="assets/mosaic-portrait-v2.svg" width="72%" alt="Animated mosaic portrait assembled from 9,216 flying squares"/>
+<img src="./assets/mosaic-portrait-v2.svg" width="72%" alt="Animated mosaic portrait assembled from 9,216 flying squares"/>
 
 </div>
 
@@ -78,7 +78,7 @@ The math behind ML — linear algebra, calculus, probability and statistics — 
 
 ## My stack
 
-<img src="https://raw.githubusercontent.com/eng00abdullah/eng00abdullah/main/assets/stack-grid-v2.svg" width="100%" alt="My stack as a grid of warm cards"/>
+<img src="./assets/stack-grid-v2.svg" width="100%" alt="My stack as a grid of warm cards"/>
 
 <div align="center">
 
@@ -99,7 +99,7 @@ The math behind ML — linear algebra, calculus, probability and statistics — 
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/eng00abdullah/eng00abdullah/main/assets/roadmap.svg" width="100%" alt="IBM AI Engineering roadmap: ML with Python done, then Deep Learning, GenAI, Fine-tuning, RAG and Agents"/>
+<img src="./assets/roadmap-v2.svg" width="100%" alt="IBM AI Engineering roadmap: ML with Python done, then Deep Learning, GenAI, Fine-tuning, RAG and Agents"/>
 
 </div>
 
@@ -120,7 +120,7 @@ My contribution graph, three ways — regenerated automatically every day.
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/eng00abdullah/eng00abdullah/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution graph"/>
+<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution graph"/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eng00abdullah/eng00abdullah/output-pacman/pacman-contribution-graph-dark.svg" />
