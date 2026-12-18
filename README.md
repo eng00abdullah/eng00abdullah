@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/eng00abdullah/eng00abdullah/main/assets/banner-garden.svg" width="100%" alt="Abdullah Hossam Siam — cozy animated banner with a cat, a plant and books"/>
+<img src="https://raw.githubusercontent.com/eng00abdullah/eng00abdullah/main/assets/hero-exe.svg" width="100%" alt="ABDULLAH.EXE — terminal boot sequence with a pixel portrait made of warm squares"/>
+
+<img src="https://raw.githubusercontent.com/eng00abdullah/eng00abdullah/main/assets/name-squares.svg" width="92%" alt="ABDULLAH written in contribution squares lighting up one by one"/>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Nunito&weight=600&size=22&pause=1000&color=B85C38&center=true&vCenter=true&width=820&lines=Abdullah%20Hossam%20Siam%20%E2%80%94%20AI%20student%20from%20Egypt.;Skills%3A%20Python%2C%20scikit-learn%2C%20C%2B%2B%2C%20Deep%20Learning.;IEEE%20member%20building%20ML%20projects%20in%20public.;Goal%3A%20AI%20engineer%20who%20teaches%20what%20he%20learns.;Bilingual%20notes.%20Verified%20code.%20Real%20projects." alt="Typing SVG" /></a>
 
@@ -24,6 +26,14 @@
 
 </div>
 
+## `$ git log --graph` — about me
+
+<img src="https://raw.githubusercontent.com/eng00abdullah/eng00abdullah/main/assets/about-gitlog.svg" width="100%" alt="About me as a git log timeline"/>
+
+I'm **Abdullah Hossam Siam**, an Artificial Intelligence student at **Innovation University** (Faculty of Computers and Information Technology), Egypt, and an IEEE student branch member. I'm interested in **Machine Learning, Deep Learning, NLP, Computer Vision, and Data Science**.
+
+I learn by building systems around what I study: for every course I take, I write bilingual notes lecture by lecture, verify the code against the material, draw the charts myself, and design hands-on projects on datasets most people never touch — then I publish all of it here. My goal is to become an AI engineer whose work other people can actually learn from, especially Arabic-speaking students who rarely find quality ML material in their own language.
+
 <div align="center">
 
 ## Assembled from squares
@@ -34,49 +44,12 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E3C9A8,50:C96F4A,100:8A9B7A&height=70&section=header&reversal=false" width="100%"/>
-
 ## Now
 
 - Working through the **IBM AI Engineering Professional Certificate** — Course 1 of 13 complete, notes and projects published as I go
 - Building hands-on **scikit-learn projects** on rarely used datasets: airfoil noise, ionosphere signals, wholesale customers, bank marketing
 - Helping run workshops and events with the **IEEE IU Student Branch**
 - Everything else lives on my portfolio: **[abdullahsiam.online](https://abdullahsiam.online)**
-
-## About me
-
-I'm **Abdullah Hossam Siam**, an Artificial Intelligence student at **Innovation University** (Faculty of Computers and Information Technology), Egypt, and an IEEE student branch member. I'm interested in **Machine Learning, Deep Learning, NLP, Computer Vision, and Data Science**. My portfolio, projects, and story live at **[abdullahsiam.online](https://abdullahsiam.online)**.
-
-I learn by building systems around what I study: for every course I take, I write bilingual notes lecture by lecture, verify the code against the material, draw the charts myself, and design hands-on projects on datasets most people never touch — then I publish all of it here. My goal is to become an AI engineer whose work other people can actually learn from, especially Arabic-speaking students who rarely find quality ML material in their own language.
-
-- Currently learning: Linear Algebra, Calculus, Probability and Statistics, Data Structures, Python for ML
-- Working on: small ML projects and problem-solving practice
-- Reach me: abdullahhossam414@gmail.com
-- Portfolio: [abdullahsiam.online](https://abdullahsiam.online)
-
-## What I build
-
-Bilingual ML study systems with verified code — lecture-by-lecture notes in English and Arabic, charts drawn to match the material, and hands-on projects on datasets most people never touch. Alongside that, I help run workshops and events with the IEEE student branch at my university.
-
-## Currently learning
-
-```mermaid
-flowchart LR
-    A["IBM AI Engineering<br/>Professional Certificate<br/>Course 1 of 13 done"] --> B["Deep Learning<br/>Keras · TensorFlow · PyTorch"]
-    B --> C["Generative AI<br/>Transformers · Fine-tuning · RAG"]
-    style A fill:#6F8261,color:#fff,stroke:none
-    style B fill:#C96F4A,color:#fff,stroke:none
-    style C fill:#D9A441,color:#fff,stroke:none
-```
-
-- **IBM AI Engineering Professional Certificate** — 13-course certificate; Course 1 complete, with hands-on projects, and notes published course by course
-- **Machine Learning Specialization** (Andrew Ng, DeepLearning.AI) — all 151 lectures noted in English and Arabic
-- **Mathematics for Machine Learning and Data Science** (DeepLearning.AI) — all 219 lectures noted in English and Arabic
-- University coursework: computational intelligence, cognitive sciences, software engineering, web development
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8A9B7A,50:C96F4A,100:E3C9A8&height=70&section=header&reversal=true" width="100%"/>
-
-<img src="assets/code-rain.svg" width="100%" alt="Falling code rain of ML terms"/>
 
 ## Featured repositories
 
@@ -97,11 +70,11 @@ Three study systems, built lecture by lecture and published for anyone to use �
 | [**Machine Learning Specialization — Andrew Ng**](https://github.com/eng00abdullah/Machine-Learning-Specialization-AndrewNg) | Andrew Ng's full specialization: all 151 lectures in English and Arabic, with code reproducing the lectures' exact numbers |
 | [**Mathematics for Machine Learning and Data Science**](https://github.com/eng00abdullah/mathematics-for-machine-learning-and-data-science) | The math behind ML — linear algebra, calculus, probability and statistics — all 219 lectures in English and Arabic |
 
-## Tech stack
+## `$ ls ~/stack`
+
+<img src="https://raw.githubusercontent.com/eng00abdullah/eng00abdullah/main/assets/stack-grid.svg" width="100%" alt="My stack as a grid of warm cards"/>
 
 <div align="center">
-
-<img src="assets/tech-orbit.svg" width="52%" alt="Tech orbit — Python, ML, Deep Learning and GenAI orbiting a warm core"/>
 
 <img src="https://skillicons.dev/icons?i=python,cpp,sklearn,tensorflow,pytorch,js,html,css,git,github,linux,ubuntu&theme=dark&perline=12" alt="Tech stack" />
 
@@ -116,7 +89,16 @@ Three study systems, built lecture by lecture and published for anyone to use �
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E3C9A8,50:C96F4A,100:8A9B7A&height=70&section=header&reversal=false" width="100%"/>
+## Currently learning
+
+```mermaid
+flowchart LR
+    A["IBM AI Engineering<br/>Professional Certificate<br/>Course 1 of 13 done"] --> B["Deep Learning<br/>Keras · TensorFlow · PyTorch"]
+    B --> C["Generative AI<br/>Transformers · Fine-tuning · RAG"]
+    style A fill:#6F8261,color:#fff,stroke:none
+    style B fill:#C96F4A,color:#fff,stroke:none
+    style C fill:#D9A441,color:#fff,stroke:none
+```
 
 ## GitHub stats
 
@@ -127,12 +109,7 @@ Three study systems, built lecture by lecture and published for anyone to use �
 
 <img src="https://streak-stats.demolab.com?user=eng00abdullah&hide_border=true&background=2B211C&ring=C96F4A&fire=D9A441&currStreakLabel=E3C9A8&sideLabels=EADBC8&currStreakNum=FBF3E4&sideNums=FBF3E4&dates=B8A58F&border_radius=12" alt="GitHub streak" />
 
-
-
 </div>
-
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8A9B7A,50:C96F4A,100:E3C9A8&height=70&section=header&reversal=true" width="100%"/>
 
 ## Contribution art
 
