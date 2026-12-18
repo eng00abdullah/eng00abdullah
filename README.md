@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/eng00abdullah/eng00abdullah/main/assets/hero-exe.svg" width="100%" alt="ABDULLAH.EXE — terminal boot sequence with a pixel portrait made of warm squares"/>
+<img src="https://raw.githubusercontent.com/eng00abdullah/eng00abdullah/main/assets/hero-exe-v2.svg" width="100%" alt="ABDULLAH.EXE — terminal boot sequence with a pixel portrait made of warm squares"/>
 
-<img src="https://raw.githubusercontent.com/eng00abdullah/eng00abdullah/main/assets/name-in-squares.svg" width="92%" alt="ABDULLAH written in contribution squares lighting up one by one"/>
+<img src="https://raw.githubusercontent.com/eng00abdullah/eng00abdullah/main/assets/name-in-squares-v2.svg" width="92%" alt="ABDULLAH written in contribution squares lighting up one by one"/>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Nunito&weight=600&size=22&pause=1000&color=B85C38&center=true&vCenter=true&width=820&lines=Abdullah%20Hossam%20Siam%20%E2%80%94%20AI%20student%20from%20Egypt.;Skills%3A%20Python%2C%20scikit-learn%2C%20C%2B%2B%2C%20Deep%20Learning.;IEEE%20member%20building%20ML%20projects%20in%20public.;Goal%3A%20AI%20engineer%20who%20teaches%20what%20he%20learns.;Bilingual%20notes.%20Verified%20code.%20Real%20projects." alt="Typing SVG" /></a>
 
@@ -15,18 +15,18 @@
 ![Stars](https://img.shields.io/github/stars/eng00abdullah?style=for-the-badge&color=D9A441&logo=github)
 
 [![Website](https://img.shields.io/badge/Website-abdullahsiam.online-C96F4A?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=2B211C)](https://abdullahsiam.online)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdullah-hossam-892062344)
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=Facebook&logoColor=white)](https://www.facebook.com/abdullah.h.siam.2025)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://www.instagram.com/eng0_0abdullah/)
-[![X](https://img.shields.io/badge/X-black.svg?style=for-the-badge&logo=X&logoColor=white)](https://x.com/eng0_0abdullah)
-[![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?style=for-the-badge&logo=TikTok&logoColor=white)](https://www.tiktok.com/@eng0.0abdullah)
-[![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?style=for-the-badge&logo=Reddit&logoColor=white)](https://www.reddit.com/user/eng0_0abdullah/)
-[![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?style=for-the-badge&logo=Pinterest&logoColor=white)](https://pin.it/5ImTnR6gK)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abdullahhossam414@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-C96F4A?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=2B211C)](https://www.linkedin.com/in/abdullah-hossam-892062344)
+[![Facebook](https://img.shields.io/badge/Facebook-6F8261?style=for-the-badge&logo=Facebook&logoColor=white&labelColor=2B211C)](https://www.facebook.com/abdullah.h.siam.2025)
+[![Instagram](https://img.shields.io/badge/Instagram-D9A441?style=for-the-badge&logo=Instagram&logoColor=white&labelColor=2B211C)](https://www.instagram.com/eng0_0abdullah/)
+[![X](https://img.shields.io/badge/X-3E2F26?style=for-the-badge&logo=X&logoColor=white&labelColor=2B211C)](https://x.com/eng0_0abdullah)
+[![TikTok](https://img.shields.io/badge/TikTok-8A9B7A?style=for-the-badge&logo=TikTok&logoColor=white&labelColor=2B211C)](https://www.tiktok.com/@eng0.0abdullah)
+[![Reddit](https://img.shields.io/badge/Reddit-B85C38?style=for-the-badge&logo=Reddit&logoColor=white&labelColor=2B211C)](https://www.reddit.com/user/eng0_0abdullah/)
+[![Pinterest](https://img.shields.io/badge/Pinterest-A6533A?style=for-the-badge&logo=Pinterest&logoColor=white&labelColor=2B211C)](https://pin.it/5ImTnR6gK)
+[![Email](https://img.shields.io/badge/Email-C96F4A?style=for-the-badge&logo=gmail&logoColor=white&labelColor=2B211C)](mailto:abdullahhossam414@gmail.com)
 
 </div>
 
-## `$ git log --graph` — about me
+## About me
 
 <img src="https://raw.githubusercontent.com/eng00abdullah/eng00abdullah/main/assets/about-gitlog.svg" width="100%" alt="About me as a git log timeline"/>
 
@@ -38,9 +38,9 @@ I learn by building systems around what I study: for every course I take, I writ
 
 ## Assembled from squares
 
-3,136 squares fly in from everywhere, in random order, and become me. Watch it loop.
+9,216 squares fly in from everywhere, in random order, and become me. Watch it loop.
 
-<img src="assets/mosaic-portrait.svg" width="72%" alt="Animated mosaic portrait assembled from 3,136 flying squares"/>
+<img src="assets/mosaic-portrait-v2.svg" width="72%" alt="Animated mosaic portrait assembled from 9,216 flying squares"/>
 
 </div>
 
@@ -64,28 +64,34 @@ Three study systems, built lecture by lecture and published for anyone to use �
 
 </div>
 
-| Repository | What's inside |
-|---|---|
-| [**IBM AI Engineering Professional Certificate**](https://github.com/eng00abdullah/IBM-AI-Engineering-Professional-Certificate) | IBM's 13-course certificate, noted in English and Arabic — Course 1 complete, with verified code, charts, and hands-on projects |
-| [**Machine Learning Specialization — Andrew Ng**](https://github.com/eng00abdullah/Machine-Learning-Specialization-AndrewNg) | Andrew Ng's full specialization: all 151 lectures in English and Arabic, with code reproducing the lectures' exact numbers |
-| [**Mathematics for Machine Learning and Data Science**](https://github.com/eng00abdullah/mathematics-for-machine-learning-and-data-science) | The math behind ML — linear algebra, calculus, probability and statistics — all 219 lectures in English and Arabic |
+### [IBM AI Engineering Professional Certificate](https://github.com/eng00abdullah/IBM-AI-Engineering-Professional-Certificate)
 
-## `$ ls ~/stack`
+IBM's 13-course certificate, noted in English and Arabic — Course 1 complete, with verified code, charts, and hands-on projects.
 
-<img src="https://raw.githubusercontent.com/eng00abdullah/eng00abdullah/main/assets/stack-grid.svg" width="100%" alt="My stack as a grid of warm cards"/>
+### [Machine Learning Specialization — Andrew Ng](https://github.com/eng00abdullah/Machine-Learning-Specialization-AndrewNg)
+
+Andrew Ng's full specialization: all 151 lectures in English and Arabic, with code reproducing the lectures' exact numbers.
+
+### [Mathematics for Machine Learning and Data Science](https://github.com/eng00abdullah/mathematics-for-machine-learning-and-data-science)
+
+The math behind ML — linear algebra, calculus, probability and statistics — all 219 lectures in English and Arabic.
+
+## My stack
+
+<img src="https://raw.githubusercontent.com/eng00abdullah/eng00abdullah/main/assets/stack-grid-v2.svg" width="100%" alt="My stack as a grid of warm cards"/>
 
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=python,cpp,sklearn,tensorflow,pytorch,js,html,css,git,github,linux,ubuntu&theme=dark&perline=12" alt="Tech stack" />
 
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
-![SciPy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=white)
-![Photoshop](https://img.shields.io/badge/Adobe%20Photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white)
-![Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white)
-![Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white)
-![After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white)
+![NumPy](https://img.shields.io/badge/numpy-6F8261.svg?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/pandas-3E2F26.svg?style=for-the-badge&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-D9A441.svg?style=for-the-badge&logo=Matplotlib&logoColor=white)
+![SciPy](https://img.shields.io/badge/SciPy-8A9B7A.svg?style=for-the-badge&logo=scipy&logoColor=white)
+![Photoshop](https://img.shields.io/badge/Adobe%20Photoshop-C96F4A.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white)
+![Illustrator](https://img.shields.io/badge/adobe%20illustrator-D9A441.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white)
+![Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-8A9B7A.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white)
+![After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-B85C38.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white)
 
 </div>
 
