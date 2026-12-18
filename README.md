@@ -97,14 +97,11 @@ The math behind ML — linear algebra, calculus, probability and statistics — 
 
 ## Currently learning
 
-```mermaid
-flowchart LR
-    A["IBM AI Engineering<br/>Professional Certificate<br/>Course 1 of 13 done"] --> B["Deep Learning<br/>Keras · TensorFlow · PyTorch"]
-    B --> C["Generative AI<br/>Transformers · Fine-tuning · RAG"]
-    style A fill:#6F8261,color:#fff,stroke:none
-    style B fill:#C96F4A,color:#fff,stroke:none
-    style C fill:#D9A441,color:#fff,stroke:none
-```
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/eng00abdullah/eng00abdullah/main/assets/roadmap.svg" width="100%" alt="IBM AI Engineering roadmap: ML with Python done, then Deep Learning, GenAI, Fine-tuning, RAG and Agents"/>
+
+</div>
 
 ## GitHub stats
 
