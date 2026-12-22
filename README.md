@@ -4,7 +4,7 @@
 
 <img src="./assets/name-in-squares-v2.svg" width="92%" alt="ABDULLAH written in contribution squares lighting up one by one"/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Nunito&weight=600&size=22&pause=1000&color=B85C38&center=true&vCenter=true&width=820&lines=Abdullah%20Hossam%20Siam%20%E2%80%94%20AI%20student%20from%20Egypt.;Skills%3A%20Python%2C%20scikit-learn%2C%20C%2B%2B%2C%20Deep%20Learning.;IEEE%20member%20building%20ML%20projects%20in%20public.;Goal%3A%20AI%20engineer%20who%20teaches%20what%20he%20learns.;Bilingual%20notes.%20Verified%20code.%20Real%20projects." alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Nunito&weight=600&size=22&pause=1000&color=B85C38&center=true&vCenter=true&width=820&lines=Abdullah%20Hossam%20Siam%20%E2%80%94%20AI%20Engineer%20from%20Egypt.;Skills%3A%20Python%2C%20scikit-learn%2C%20C%2B%2B%2C%20Deep%20Learning.;Vice%20Chair%2C%20IEEE%20IU%20SB%20building%20ML%20projects%20in%20public.;AI%20Engineer%20who%20teaches%20what%20he%20learns.;Bilingual%20notes.%20Verified%20code.%20Real%20projects." alt="Typing SVG" /></a>
 
 [![Portfolio — abdullahsiam.online](https://img.shields.io/badge/Portfolio-abdullahsiam.online-C96F4A?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=6F8261)](https://abdullahsiam.online)
 
@@ -17,7 +17,7 @@
 [![Website](https://img.shields.io/badge/Website-abdullahsiam.online-C96F4A?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=2B211C)](https://abdullahsiam.online)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-C96F4A?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=2B211C)](https://www.linkedin.com/in/abdullah-hossam-892062344)
 [![Facebook](https://img.shields.io/badge/Facebook-6F8261?style=for-the-badge&logo=Facebook&logoColor=white&labelColor=2B211C)](https://www.facebook.com/abdullah.h.siam.2025)
-[![Instagram](https://img.shields.io/badge/Instagram-D9A441?style=for-the-badge&logo=Instagram&logoColor=white&labelColor=2B211C)](https://www.instagram.com/eng0_0abdullah/)
+[![Instagram](https://img.shields.io/badge/Instagram-D9A441?style=for-the-badge&logo=Instagram&logoColor=white&labelColor=2B211C)](https://www.instagram.com/eng00abdullah/)
 [![X](https://img.shields.io/badge/X-3E2F26?style=for-the-badge&logo=X&logoColor=white&labelColor=2B211C)](https://x.com/eng0_0abdullah)
 [![TikTok](https://img.shields.io/badge/TikTok-8A9B7A?style=for-the-badge&logo=TikTok&logoColor=white&labelColor=2B211C)](https://www.tiktok.com/@eng0.0abdullah)
 [![Reddit](https://img.shields.io/badge/Reddit-B85C38?style=for-the-badge&logo=Reddit&logoColor=white&labelColor=2B211C)](https://www.reddit.com/user/eng0_0abdullah/)
@@ -30,9 +30,9 @@
 
 <img src="./assets/about-gitlog.svg" width="100%" alt="About me as a git log timeline"/>
 
-I'm **Abdullah Hossam Siam**, an Artificial Intelligence student at **Innovation University** (Faculty of Computers and Information Technology), Egypt, and an IEEE student branch member. I'm interested in **Machine Learning, Deep Learning, NLP, Computer Vision, and Data Science**.
+I'm **Abdullah Hossam Siam**, an Artificial Intelligence student at **Innovation University** (Faculty of Computers and Information Technology), Egypt, and Vice Chair of the IEEE Innovation University Student Branch. I'm interested in **Machine Learning, Deep Learning, NLP, Computer Vision, and Data Science**.
 
-I learn by building systems around what I study: for every course I take, I write bilingual notes lecture by lecture, verify the code against the material, draw the charts myself, and design hands-on projects on datasets most people never touch — then I publish all of it here. My goal is to become an AI engineer whose work other people can actually learn from, especially Arabic-speaking students who rarely find quality ML material in their own language.
+I learn by building systems around what I study: for every course I take, I write bilingual notes lecture by lecture, verify the code against the material, draw the charts myself, and design hands-on projects on datasets most people never touch — then I publish all of it here. I work as an AI Engineer whose work other people can actually learn from, especially Arabic-speaking students who rarely find quality ML material in their own language.
 
 <div align="center">
 
@@ -48,7 +48,7 @@ I learn by building systems around what I study: for every course I take, I writ
 
 - Working through the **IBM AI Engineering Professional Certificate** — Course 1 of 13 complete, notes and projects published as I go
 - Building hands-on **scikit-learn projects** on rarely used datasets: airfoil noise, ionosphere signals, wholesale customers, bank marketing
-- Helping run workshops and events with the **IEEE IU Student Branch**
+- Vice Chair of IEEE IU SB — helping run workshops and events with the **IEEE IU Student Branch**
 - Everything else lives on my portfolio: **[abdullahsiam.online](https://abdullahsiam.online)**
 
 ## Featured repositories
