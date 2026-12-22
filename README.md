@@ -15,7 +15,7 @@
 ![Stars](https://img.shields.io/github/stars/eng00abdullah?style=for-the-badge&color=D9A441&logo=github)
 
 [![Website](https://img.shields.io/badge/Website-abdullahsiam.online-C96F4A?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=2B211C)](https://abdullahsiam.online)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-C96F4A?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=2B211C)](https://www.linkedin.com/in/abdullah-hossam-892062344)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-C96F4A?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=2B211C)](https://www.linkedin.com/in/eng00abdullah)
 [![Facebook](https://img.shields.io/badge/Facebook-6F8261?style=for-the-badge&logo=Facebook&logoColor=white&labelColor=2B211C)](https://www.facebook.com/abdullah.h.siam.2025)
 [![Instagram](https://img.shields.io/badge/Instagram-D9A441?style=for-the-badge&logo=Instagram&logoColor=white&labelColor=2B211C)](https://www.instagram.com/eng00abdullah/)
 [![X](https://img.shields.io/badge/X-3E2F26?style=for-the-badge&logo=X&logoColor=white&labelColor=2B211C)](https://x.com/eng0_0abdullah)
